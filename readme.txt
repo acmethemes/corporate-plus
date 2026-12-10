@@ -45,12 +45,10 @@ The exceptions to license are as follows:
 
 == Screenshots ==
 
-* https://pixabay.com/en/startup-start-up-notebooks-creative-593324/ - License CC0 Public Domain
 
 == Other Images ==
 
 * no-image-400-320.png self created GPLv2
-* contact-bg : https://pixabay.com/en/continents-earth-globe-global-695189/  License CC0 Public Domain
 
 == Changelog ==
 
