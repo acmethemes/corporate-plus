@@ -140,7 +140,7 @@ function corporate_plus_scripts() {
 	$corporate_plus_enable_animation = $corporate_plus_customizer_all_values['corporate-plus-enable-animation'];
 
 	/*google font*/
-	wp_enqueue_style( 'corporate-plus-googleapis', '//fonts.googleapis.com/css?family=Lato:400,700,300', array(), null );
+	wp_enqueue_style( 'corporate-plus-googleapis', 'https://fonts.googleapis.com/css?family=Lato:400,700,300', array(), null );
 
 	/*Bootstrap*/
 	wp_enqueue_style( 'bootstrap', get_template_directory_uri() . '/assets/library/bootstrap/css/bootstrap.min.css', array(), '3.3.6' );

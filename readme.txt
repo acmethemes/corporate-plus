@@ -5,7 +5,7 @@ Tags: e-commerce, portfolio, education, one-column, two-columns, three-columns, 
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 4.0.1
+Stable tag: 4.0.1.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -51,6 +51,9 @@ The exceptions to license are as follows:
 * no-image-400-320.png self created GPLv2
 
 == Changelog ==
+
+= 4.0.1.1 - Dec 14 2026 =
+* Fixed: Block editor Google Fonts URL was missing its `https://` scheme, causing a certificate error in the editor.
 
 = 4.0.1 - Dec 09 2026 =
 * Updated: WordPress 7.2 compatibility

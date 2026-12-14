@@ -1,5 +1,8 @@
 == Changelog ==
 
+= 4.0.1.1 - Dec 14 2026 =
+* Fixed: Block editor Google Fonts URL was missing its `https://` scheme, causing a certificate error in the editor.
+
 = 4.0.1 - Dec 09 2026 =
 * Updated: WordPress 7.2 compatibility
 

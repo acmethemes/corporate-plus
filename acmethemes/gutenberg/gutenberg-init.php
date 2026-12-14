@@ -62,7 +62,7 @@ function corporate_plus_dynamic_editor_styles(){
  * Enqueue block editor style
  */
 function corporate_plus_block_editor_styles() {
-	wp_enqueue_style( 'corporate_plus-googleapis', 'fonts.googleapis.com/css?family=Lato:100,100i,300,300i,400,400i,700,700i,900,900i', array(), null );
+	wp_enqueue_style( 'corporate_plus-googleapis', 'https://fonts.googleapis.com/css?family=Lato:100,100i,300,300i,400,400i,700,700i,900,900i', array(), null );
 	wp_enqueue_style( 'corporate_plus-block-editor-styles', get_template_directory_uri() . '/acmethemes/gutenberg/gutenberg-edit.css', false, '1.0' );
 
 	/**

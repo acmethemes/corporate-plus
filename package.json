@@ -1,9 +1,9 @@
 {
 	"name": "corporate-plus",
-	"version": "4.0.1",
+	"version": "4.0.1.1",
 	"scripts": {
 		"makepot": "wp i18n make-pot . languages/corporate-plus.pot --skip-js --exclude=node_modules,deploy",
-		"deploy": "npm-run-all makepot deploy:bundle",
+		"deploy": "npm run makepot && npm run deploy:bundle",
 		"deploy:bundle": "node .bin/deploy.js"
 	},
 	"devDependencies": {
